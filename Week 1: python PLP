@@ -1,0 +1,4 @@
+calculation = input("Subtract 11 from 2")
+a = 11
+b = 2
+print("Answer: ", a - b)
